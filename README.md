@@ -1,5 +1,5 @@
 # ARKO_single_cell_RNAseq
-This repository contains our single cell RNAseq data of the ARKO project
+This repository contains our single cell RNAseq data of the [ARKO project](https://www.biorxiv.org/content/10.64898/2026.02.13.705807v1.abstract)
 
 [![Single-Cell UMAP Visualizer](./img/umapadata_Dan_umap_leiden_r1.png)](https://danli349.github.io/ARKO_single_cell_RNAseq/) 
 
